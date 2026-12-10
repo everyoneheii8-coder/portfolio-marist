@@ -23,7 +23,7 @@ const experiences = [
     org: "HIMATIF",
     year: "2025 - 2026",
     desc: "Membantu ketua dalam mengelola organisasi dan pengambilan keputusan strategis.",
-    image: "/waketum.jpg",
+    image: "/kadiv.jpg",
   },
   {
   title: "IT Intern",
